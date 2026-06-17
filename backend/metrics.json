@@ -1,0 +1,38 @@
+{
+    "Random Forest": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion_matrix": {
+            "tn": 6,
+            "fp": 0,
+            "fn": 0,
+            "tp": 6
+        }
+    },
+    "Naive Bayes": {
+        "accuracy": 0.9166666666666666,
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1": 0.9230769230769231,
+        "confusion_matrix": {
+            "tn": 5,
+            "fp": 1,
+            "fn": 0,
+            "tp": 6
+        }
+    },
+    "Logistic Regression": {
+        "accuracy": 0.9166666666666666,
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1": 0.9230769230769231,
+        "confusion_matrix": {
+            "tn": 5,
+            "fp": 1,
+            "fn": 0,
+            "tp": 6
+        }
+    }
+}
